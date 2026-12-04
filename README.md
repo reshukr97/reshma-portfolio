@@ -43,5 +43,27 @@ Successfully implemented an end-to-end deployment workflow connecting GitHub, Gi
 ## System Architecture
 
 The following diagram illustrates the end-to-end CI/CD workflow, from code development and GitHub integration to automated deployment on AWS S3.
-<img width="2236" height="1506" alt="architecture" src="https://github.com/user-attachments/assets/dcfc432c-8d4b-49b0-b30c-ef05e04fb250" />
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A["Developer - VS Code"] --> B["Git Push"]
+    B --> C["GitHub Repository"]
+
+    C --> D["GitHub Actions - CI"]
+    C --> E["Jenkins - Poll SCM"]
+
+    E --> F["Checkout Code"]
+    F --> G["AWS CLI Deployment"]
+    G --> H["AWS S3 Bucket"]
+
+    I["Terraform"] --> J["AWS EC2 - Jenkins"]
+    I --> H
+    K["IAM Role"] --> J
+    J --> G
+
+    H --> L["Live Portfolio Website"]
+```
+
 
