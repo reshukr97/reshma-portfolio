@@ -43,4 +43,5 @@ Successfully implemented an end-to-end deployment workflow connecting GitHub, Gi
 ## System Architecture
 
 The following diagram illustrates the end-to-end CI/CD workflow, from code development and GitHub integration to automated deployment on AWS S3.
-<img width="2236" height="1506" alt="architecture" src="https://github.com/user-attachments/assets/ea86404d-e576-4938-a2f6-c5ab69fc07b8" />
+<img width="2236" height="1506" alt="architecture" src="https://github.com/user-attachments/assets/dcfc432c-8d4b-49b0-b30c-ef05e04fb250" />
+
